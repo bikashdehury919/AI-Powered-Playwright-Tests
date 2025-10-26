@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}Add User{% endblock %}
+
+{% block content %}
+<div class="form-container">
+  <h2>Add User</h2>
+  <form method="post">
+    <label>First Name:</label>
+    <input type="text" name="first_name" required />
+
+    <label>Last Name:</label>
+    <input type="text" name="last_name" required />
+
+    <label>Gender:</label>
+    <select name="gender" required>
+      <option value="" disabled selected>Select gender</option>
+      <option value="Male">Male</option>
+      <option value="Female">Female</option>
+      <option value="Other">Other</option>
+    </select>
+
+    <label>Company:</label>
+    <input type="text" name="company" />
+
+    <label>Street Address 1:</label>
+    <input type="text" name="street_address1" />
+
+    <label>Street Address 2:</label>
+    <input type="text" name="street_address2" />
+
+    <label>Street Address 3:</label>
+    <input type="text" name="street_address3" />
+
+    <label>City:</label>
+    <input type="text" name="city" />
+
+    <label>State:</label>
+    <input type="text" name="state" />
+
+    <label>Zip Code:</label>
+    <input type="text" name="zip_code" />
+
+    <label>Country:</label>
+    <input type="text" name="country" />
+
+    <label>Phone Number:</label>
+    <input type="text" name="phone_number" />
+
+    <button type="submit" class="btn btn-primary full-width">Add User</button>
+  </form>
+</div>
+{% endblock %}

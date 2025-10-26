@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block title %}Edit User{% endblock %}
+
+{% block content %}
+<div class="form-container">
+  <h2>Edit User: {{ user.user_code }}</h2>
+  <form method="post">
+    <label>First Name:</label>
+    <input type="text" name="first_name" value="{{ user.first_name }}" required />
+
+    <label>Last Name:</label>
+    <input type="text" name="last_name" value="{{ user.last_name }}" required />
+
+    <label>Gender:</label>
+    <select name="gender" required>
+      <option value="Male" {% if user.gender == 'Male' %}selected{% endif %}>Male</option>
+      <option value="Female" {% if user.gender == 'Female' %}selected{% endif %}>Female</option>
+      <option value="Other" {% if user.gender == 'Other' %}selected{% endif %}>Other</option>
+    </select>
+
+    <label>Company:</label>
+    <input type="text" name="company" value="{{ user.company }}" />
+
+    <label>Street Address 1:</label>
+    <input type="text" name="street_address1" value="{{ user.street_address1 }}" />
+
+    <label>Street Address 2:</label>
+    <input type="text" name="street_address2" value="{{ user.street_address2 }}" />
+
+    <label>Street Address 3:</label>
+    <input type="text" name="street_address3" value="{{ user.street_address3 }}" />
+
+    <label>City:</label>
+    <input type="text" name="city" value="{{ user.city }}" />
+
+    <label>State:</label>
+    <input type="text" name="state" value="{{ user.state }}" />
+
+    <label>Zip Code:</label>
+    <input type="text" name="zip_code" value="{{ user.zip_code }}" />
+
+    <label>Country:</label>
+    <input type="text" name="country" value="{{ user.country }}" />
+
+    <label>Phone Number:</label>
+    <input type="text" name="phone_number" value="{{ user.phone_number }}" />
+
+    <button type="submit" class="btn btn-primary full-width">Update User</button>
+  </form>
+</div>
+{% endblock %}
